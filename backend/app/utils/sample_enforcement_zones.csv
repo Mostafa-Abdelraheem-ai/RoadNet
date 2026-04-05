@@ -1,0 +1,6 @@
+label,latitude,longitude,radius_meters,confidence_score,source,last_verified_at
+Nasr City Awareness Zone,30.0565,31.3300,600,0.74,community_seed,2026-03-20T10:00:00+00:00
+Heliopolis Safety Zone,30.0982,31.3244,500,0.69,community_seed,2026-03-22T10:00:00+00:00
+Maadi Ring Road Awareness,29.9629,31.2566,700,0.71,community_seed,2026-03-25T10:00:00+00:00
+New Cairo Connector Zone,30.0280,31.4913,800,0.66,community_seed,2026-03-27T10:00:00+00:00
+

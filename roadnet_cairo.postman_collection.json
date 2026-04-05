@@ -1,0 +1,59 @@
+{
+  "info": {
+    "name": "RoadNet Cairo MVP",
+    "_postman_id": "roadnet-cairo-mvp",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"admin@roadnet.local\",\"password\":\"RoadNet123!\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/auth/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "Nearby Reports",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/reports/nearby?lat=30.0444&lng=31.2357&radius=5000",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "reports", "nearby"],
+          "query": [
+            { "key": "lat", "value": "30.0444" },
+            { "key": "lng", "value": "31.2357" },
+            { "key": "radius", "value": "5000" }
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost"
+    }
+  ]
+}
+

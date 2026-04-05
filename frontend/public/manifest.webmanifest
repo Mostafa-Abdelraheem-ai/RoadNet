@@ -1,0 +1,10 @@
+{
+  "name": "RoadNet Cairo",
+  "short_name": "RoadNet",
+  "display": "standalone",
+  "theme_color": "#081018",
+  "background_color": "#081018",
+  "start_url": "/",
+  "description": "Live road safety awareness for Cairo drivers."
+}
+
