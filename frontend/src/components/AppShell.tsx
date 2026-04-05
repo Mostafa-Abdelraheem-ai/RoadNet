@@ -1,4 +1,5 @@
 import { NavLink, Outlet } from "react-router-dom";
+import { AppLogo } from "./AppLogo";
 import { useSession } from "../hooks/useSession";
 import { useAuthStore } from "../features/auth/store";
 import { cn } from "../lib/utils";
@@ -19,9 +20,12 @@ export function AppShell() {
     <div className="min-h-screen bg-slate-950 text-white">
       <header className="sticky top-0 z-30 border-b border-white/10 bg-slate-950/85 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
-          <div>
-            <p className="text-xs uppercase tracking-[0.35em] text-brand-300">RoadNet Cairo</p>
-            <h1 className="text-lg font-semibold">Driver safety network</h1>
+          <div className="flex items-center gap-4">
+            <AppLogo imageClassName="w-36 sm:w-40" />
+            <div className="hidden lg:block">
+              <p className="text-sm font-semibold text-white">Driver safety network</p>
+              <p className="text-xs uppercase tracking-[0.28em] text-brand-300">Live incidents, route-aware alerts, trusted confirmations</p>
+            </div>
           </div>
           <div className="flex items-center gap-3">
             <span className="hidden rounded-full border border-white/10 px-3 py-1 text-xs text-white/70 md:block">
@@ -58,4 +62,3 @@ export function AppShell() {
     </div>
   );
 }
-

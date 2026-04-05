@@ -21,15 +21,17 @@ report_category_enum = postgresql.ENUM(
     "blocked_road",
     "bad_road",
     name="reportcategory",
+    create_type=False,
 )
-report_status_enum = postgresql.ENUM("active", "expired", "flagged", "removed", name="reportstatus")
-vote_type_enum = postgresql.ENUM("confirm", "deny", "upvote", "downvote", name="votetype")
-source_type_enum = postgresql.ENUM("user", "seeded", "inferred", "admin", name="sourcetype")
+report_status_enum = postgresql.ENUM("active", "expired", "flagged", "removed", name="reportstatus", create_type=False)
+vote_type_enum = postgresql.ENUM("confirm", "deny", "upvote", "downvote", name="votetype", create_type=False)
+source_type_enum = postgresql.ENUM("user", "seeded", "inferred", "admin", name="sourcetype", create_type=False)
 notification_type_enum = postgresql.ENUM(
     "nearby_report",
     "report_status",
     "admin_message",
     name="notificationtype",
+    create_type=False,
 )
 
 
@@ -181,4 +183,3 @@ def downgrade() -> None:
     vote_type_enum.drop(op.get_bind(), checkfirst=True)
     report_status_enum.drop(op.get_bind(), checkfirst=True)
     report_category_enum.drop(op.get_bind(), checkfirst=True)
-

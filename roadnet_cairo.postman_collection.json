@@ -23,7 +23,7 @@
         "header": [{ "key": "Content-Type", "value": "application/json" }],
         "body": {
           "mode": "raw",
-          "raw": "{\"email\":\"admin@roadnet.local\",\"password\":\"RoadNet123!\"}"
+          "raw": "{\"email\":\"admin@example.com\",\"password\":\"RoadNet123!\"}"
         },
         "url": {
           "raw": "{{baseUrl}}/api/v1/auth/login",
@@ -56,4 +56,3 @@
     }
   ]
 }
-

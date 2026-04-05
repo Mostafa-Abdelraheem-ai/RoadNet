@@ -36,9 +36,9 @@ def seed_demo_data() -> None:
 
         password = get_password_hash(settings.default_demo_password)
         users = [
-            User(full_name="RoadNet Admin", email="admin@roadnet.local", phone="+201000000001", hashed_password=password, is_admin=True, reputation_score=92),
-            User(full_name="Mariam Hassan", email="mariam@roadnet.local", phone="+201000000002", hashed_password=password, reputation_score=76),
-            User(full_name="Omar Tarek", email="omar@roadnet.local", phone="+201000000003", hashed_password=password, reputation_score=68),
+            User(full_name="RoadNet Admin", email="admin@example.com", phone="+201000000001", hashed_password=password, is_admin=True, reputation_score=92),
+            User(full_name="Mariam Hassan", email="mariam@example.com", phone="+201000000002", hashed_password=password, reputation_score=76),
+            User(full_name="Omar Tarek", email="omar@example.com", phone="+201000000003", hashed_password=password, reputation_score=68),
         ]
         db.add_all(users)
         db.flush()
@@ -102,4 +102,3 @@ def seed_demo_data() -> None:
 
 if __name__ == "__main__":
     seed_demo_data()
-

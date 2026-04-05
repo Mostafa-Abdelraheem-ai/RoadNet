@@ -17,7 +17,9 @@ class Settings(BaseSettings):
     redis_url: str = "redis://redis:6379/0"
     mapbox_token: str = ""
     mapbox_directions_base_url: str = "https://api.mapbox.com/directions/v5/mapbox/driving"
-    cors_origins: List[str] = Field(default_factory=lambda: ["http://localhost:5173", "http://localhost"])
+    cors_origins: List[str] = Field(
+        default_factory=lambda: ["http://localhost:5173", "http://localhost:4173", "http://localhost"]
+    )
     default_search_radius_meters: int = 3000
     report_rate_limit_per_hour: int = 20
     vote_rate_limit_per_hour: int = 60
@@ -41,4 +43,3 @@ def get_settings() -> Settings:
 
 
 settings = get_settings()
-

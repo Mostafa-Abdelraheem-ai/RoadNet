@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { AppLogo } from "../components/AppLogo";
 import { Button, Card } from "../components/ui";
 
 export function LandingPage() {
@@ -7,7 +8,11 @@ export function LandingPage() {
       <div className="mx-auto flex min-h-screen max-w-7xl flex-col justify-center px-6 py-20">
         <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
           <div className="space-y-8">
-            <p className="text-xs uppercase tracking-[0.4em] text-brand-300">RoadNet Cairo</p>
+            <AppLogo
+              imageClassName="w-72 max-w-full sm:w-80"
+              subtitle="Road awareness network for Cairo drivers"
+              subtitleClassName="max-w-md text-base text-white/58"
+            />
             <div className="space-y-5">
               <h1 className="max-w-3xl text-5xl font-semibold leading-tight md:text-6xl">
                 Community-powered road awareness built for Cairo drivers.
@@ -47,4 +52,3 @@ export function LandingPage() {
     </div>
   );
 }
-

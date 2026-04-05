@@ -3,6 +3,7 @@ import { useMutation } from "@tanstack/react-query";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { fetchCurrentUser, login, register } from "../api/auth";
+import { AppLogo } from "../components/AppLogo";
 import { useAuthStore } from "../features/auth/store";
 import { queryClient } from "../lib/queryClient";
 import { Button, Card, Input } from "../components/ui";
@@ -14,7 +15,7 @@ export function AuthPage() {
   const setUser = useAuthStore((state) => state.setUser);
   const [form, setForm] = useState({
     full_name: "",
-    email: "admin@roadnet.local",
+    email: "admin@example.com",
     phone: "",
     password: "RoadNet123!"
   });
@@ -43,7 +44,12 @@ export function AuthPage() {
     <div className="flex min-h-screen items-center justify-center bg-[linear-gradient(180deg,_#081018,_#02060b)] px-4 text-white">
       <Card className="w-full max-w-md space-y-6">
         <div className="space-y-2 text-center">
-          <p className="text-xs uppercase tracking-[0.3em] text-brand-300">RoadNet Cairo</p>
+          <AppLogo
+            className="items-center"
+            imageClassName="w-52 max-w-full"
+            subtitle="Real-time road safety awareness for Cairo."
+            subtitleClassName="text-xs uppercase tracking-[0.28em] text-brand-300"
+          />
           <h1 className="text-3xl font-semibold">{isRegister ? "Create an account" : "Welcome back"}</h1>
           <p className="text-sm text-white/65">Demo admin credentials are prefilled so you can explore the full MVP quickly.</p>
         </div>
@@ -72,4 +78,3 @@ export function AuthPage() {
     </div>
   );
 }
-

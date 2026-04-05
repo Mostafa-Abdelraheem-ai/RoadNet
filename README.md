@@ -114,9 +114,9 @@ npm test
 
 ## Demo Credentials
 
-- Admin: `admin@roadnet.local` / `RoadNet123!`
-- User: `mariam@roadnet.local` / `RoadNet123!`
-- User: `omar@roadnet.local` / `RoadNet123!`
+- Admin: `admin@example.com` / `RoadNet123!`
+- User: `mariam@example.com` / `RoadNet123!`
+- User: `omar@example.com` / `RoadNet123!`
 
 ## Useful API Examples
 
@@ -125,7 +125,7 @@ Login:
 ```bash
 curl -s -X POST http://localhost/api/v1/auth/login \
   -H 'Content-Type: application/json' \
-  -d '{"email":"admin@roadnet.local","password":"RoadNet123!"}'
+  -d '{"email":"admin@example.com","password":"RoadNet123!"}'
 ```
 
 Nearby reports:
